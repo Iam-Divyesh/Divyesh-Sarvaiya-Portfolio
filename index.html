@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyesh Sarvaiya</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/site-logo.png" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-svg">
+      <svg class="svg" width="1631" height="1678" viewBox="-15 -25 1670 1725" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M373.212 1677.98C372.541 1674.81 372.543 1671.63 372.544 1668.46L372.544 1668.03C372.546 1380.29 372.546 1092.56 372.546 804.819L372.546 740.714L372.546 730.602C424.439 730.602 475.924 730.602 528.298 731.011L528.38 731.064C529.516 731.806 529.898 732.055 530.353 732.191C530.384 733.164 530.422 734.137 530.461 735.11C530.544 737.195 530.627 739.279 530.627 741.364C530.639 983.739 530.639 1226.11 530.639 1468.49V1517.72L530.639 1527.19C531.374 1527.23 532.03 1527.28 532.633 1527.33C533.785 1527.42 534.746 1527.49 535.707 1527.49C556.693 1527.48 577.68 1527.54 598.666 1527.61C646.657 1527.75 694.648 1527.89 742.624 1527.14C833.805 1525.72 923.843 1514.91 1011.76 1489.51C1092.98 1466.05 1168.25 1430.63 1235.1 1378.32C1302.13 1325.87 1354.46 1261.3 1393.49 1185.81C1424.87 1125.12 1446.07 1060.92 1459.37 993.999C1469.61 942.485 1474.41 890.509 1473.74 837.967C1472.83 765.041 1467 692.647 1451.7 621.209C1434.88 542.707 1407.15 468.562 1363.35 400.874C1318.84 332.096 1261.44 276.151 1193.71 230.488C1156.16 205.172 1116.52 183.637 1075.31 164.949C1073.75 164.242 1072.21 163.504 1070.56 162.717C1069.76 162.335 1068.94 161.94 1068.07 161.532C1068.07 107.862 1068.07 54.239 1068.78 0C1071.84 0.389706 1074.28 1.3304 1076.69 2.26065C1076.9 2.33882 1077.1 2.4169 1077.3 2.49459C1139.58 26.3314 1199.96 54.1082 1257.05 88.7414C1330.75 133.449 1396.52 187.49 1451.64 254.077C1520.47 337.234 1566.09 432.136 1594.17 535.89C1611.14 598.61 1621.42 662.486 1626.7 727.203C1626.96 730.461 1627.2 733.721 1627.44 736.98C1627.79 741.612 1628.13 746.243 1628.54 750.867C1628.56 751.097 1628.55 751.372 1628.54 751.663C1628.5 752.969 1628.45 754.579 1631 753.647C1631 808.352 1631 863.057 1630.41 918.114C1629.36 920.133 1628.64 921.777 1628.5 923.47C1624.83 966.243 1617.79 1008.47 1608.05 1050.26C1584.78 1150.14 1545.61 1243.1 1487.56 1327.9C1422.97 1422.25 1342.63 1499.83 1243.02 1556.58C1140.33 1615.09 1028.95 1647.48 912.603 1664.04C890.613 1667.17 868.479 1669.3 846.347 1671.43C837.995 1672.23 829.644 1673.04 821.3 1673.9C816.443 1674.4 811.563 1674.67 806.682 1674.94C803.406 1675.13 800.13 1675.31 796.86 1675.56C796.63 1675.58 796.355 1675.57 796.065 1675.56C794.761 1675.5 793.163 1675.43 794.04 1677.98H373.212Z" />
+        <path d="M0 236.247C3.2999 235.614 6.5998 235.773 9.8997 235.774C168.032 235.786 326.164 235.575 484.296 235.909C532.819 236.012 581.249 238.898 629.509 244.433C695.077 251.953 759.507 264.684 822.495 284.609C910.625 312.487 989.777 356.121 1058.38 418.347C1124.01 477.876 1175.6 547.393 1208.6 630.105C1226.85 675.842 1239.02 723.117 1245 771.991C1248.36 799.411 1250.18 826.865 1248.13 854.515C1247.46 863.599 1248.02 872.776 1248.02 882.277C1194.35 882.277 1141.61 882.277 1088.17 882.277C1088.83 872.251 1089.37 862.408 1090.15 852.584C1092.53 822.846 1089.93 793.369 1084.95 764.111C1075.21 706.835 1055.11 653.428 1023.6 604.498C987.048 547.748 938.469 503.754 880.313 469.977C831.391 441.563 778.896 422.266 724.153 408.72C680.72 397.973 636.65 391.168 592.114 386.981C552.406 383.248 512.623 381.816 472.774 381.79C371.61 381.725 270.447 381.769 169.283 381.769C166.275 381.769 163.267 381.769 159.636 381.769C159.636 696.617 159.636 1010.7 159.636 1325.59C106.997 1325.59 54.9831 1325.59 2.1603 1325.05C0.90079 1324.3 0.450403 1324.09 7.67488e-06 1323.88C1.04088e-08 961.577 0 599.271 0 236.247Z" />
+      </svg>
+    </div>
+  </div>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Divyesh Sarvaiya" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Divyesh Sarvaiya">Divyesh Sarvaiya</h1>
+
+          <p class="title">AI/ML Engineer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:divyeshsarvaiya2@gmail.com" class="contact-link">divyeshsarvaiya2@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+919016768065" class="contact-link">+91-9016768065</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+
+              <a href="https://linkedin.com/in/divyeshsarvaiya" class="contact-link">divyeshsarvaiya</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Surat, Gujarat, India</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://linkedin.com/in/divyeshsarvaiya" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/Iam-Divyesh" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I'm an AI/ML Engineer from Surat, Gujarat, India, specializing in machine learning, data science, and artificial intelligence.
+            I enjoy turning complex data problems into intelligent solutions and building automated workflows.
+          </p>
+
+          <p>
+            My expertise lies in designing chatbots, building ML pipelines, predictive modeling, and data analysis.
+            I'm passionate about leveraging AI to solve real-world problems and create impactful solutions.
+            Currently pursuing BCA from VNSGU University while gaining hands-on experience in the field.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="AI icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Machine Learning</h4>
+
+                <p class="service-item-text">
+                  Building intelligent ML models and pipelines for predictive analytics and automation.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Data Science icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data Science</h4>
+
+                <p class="service-item-text">
+                  Data cleaning, analysis, visualization and creating insightful dashboards.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="chatbot icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI Chatbots</h4>
+
+                <p class="service-item-text">
+                  Designing and developing intelligent chatbots for automated customer interactions.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="automation icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Workflow Automation</h4>
+
+                <p class="service-item-text">
+                  Automating business processes and workflows using AI and machine learning.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Bachelor of Computer Applications (BCA)</h4>
+
+              <span>Nov 2022 — May 2025</span>
+
+              <p class="timeline-text">
+                Currently pursuing BCA from VNSGU University, focusing on computer science fundamentals, programming,
+                and emerging technologies in AI and machine learning.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Class XII (Higher Secondary)</h4>
+
+              <span>Apr 2018 — Mar 2020</span>
+
+              <p class="timeline-text">
+                Completed Higher Secondary Education with 77.5% marks, building strong foundation in mathematics and science
+                that supports my current AI/ML career path.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">AI/ML Engineer - HeadsIn</h4>
+
+              <span>Jun 2025 — Present</span>
+
+              <p class="timeline-text">
+                Designed intelligent chatbots, built robust ML pipelines, and automated complex workflows to enhance
+                business processes and customer interactions.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Data Science Intern - Unified Mentor</h4>
+
+              <span>Jan 2025 — Jun 2025</span>
+
+              <p class="timeline-text">
+                Focused on data cleaning, comprehensive analysis, and creating insightful visualizations to support
+                data-driven decision making processes.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Data Science Intern - Prodigy InfoTech</h4>
+
+              <span>Dec 2024 — Jan 2025</span>
+
+              <p class="timeline-text">
+                Developed predictive modeling solutions and created interactive dashboards for business intelligence
+                and analytics purposes.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Python</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Machine Learning</h5>
+                <data value="85">85%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Data Science</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">SQL</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">C++</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Streamlit</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Machine Learning</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Data Science</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>AI Tools</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Machine Learning</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Data Science</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>AI Tools</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="machine learning">
+              <a href="https://huggingface.co/spaces/divyesh01/movie_recommender_system" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="movie recommender" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Movie Recommender System</h3>
+
+                <p class="project-category">Machine Learning</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="machine learning">
+              <a href="https://huggingface.co/spaces/divyesh01/twitter_sentiment_analysis" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-2.png" alt="twitter sentiment" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Twitter Sentiment Analysis</h3>
+
+                <p class="project-category">Machine Learning</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data science">
+              <a href="https://github.com/Iam-Divyesh/adventureworks_sales_report" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="adventureworks" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AdventureWorks Sales Report</h3>
+
+                <p class="project-category">Data Science</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data science">
+              <a href="https://github.com/Iam-Divyesh/walmart_sales" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.png" alt="walmart sales" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Walmart Sales Analysis</h3>
+
+                <p class="project-category">Data Science</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="ai tools">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="time-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-5.png" alt="ai toolbox" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AI Tool Box</h3>
+
+                <p class="project-category">Coming Soon</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="https://medium.com/@divyeshsarvaiya2/building-a-movie-recommender-system-a-content-based-approach-ac1484f7f30f" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/movie-recommender-system.gif" alt="Building a Movie Recommender System — A Content-Based Approach" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Machine Learning</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2024-03-12">Mar 12, 2024</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">
+                    Building a Movie Recommender System
+                  </h3>
+
+                  <p class="blog-text">
+                    A deep dive into creating a content-based movie recommender system
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1859.229444519338!2d72.84020654911204!3d21.25329560951874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1759644586683!5m2!1sen!2sin"
+              width="600"
+              height="450"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - EmailJS SDK
+  -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
